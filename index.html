@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#090909">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="JC Systems TV">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <link rel="icon" href="icon.svg">
+  <link rel="stylesheet" href="style.css">
+  <title>JC Systems TV</title>
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><span class="mark">JC</span><div><strong>JC SYSTEMS</strong><small>TV</small></div></div>
+    <button class="profile" aria-label="Perfil">●</button>
+  </header>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">SUA CENTRAL DE ENTRETENIMENTO</p>
+      <h1>O melhor do<br><em>entretenimento.</em></h1>
+      <p class="sub">Seus canais e conteúdos em um só lugar.</p>
+      <button class="gold-btn" onclick="showSection('TV ao vivo')">EXPLORAR AGORA <span>→</span></button>
+    </section>
+    <section class="section">
+      <div class="section-head"><h2>Acesse por categoria</h2><span>JC</span></div>
+      <div class="tiles">
+        <button class="tile" onclick="showSection('TV ao vivo')"><b>▣</b><span>TV ao vivo</span></button>
+        <button class="tile" onclick="showSection('Filmes')"><b>▶</b><span>Filmes</span></button>
+        <button class="tile" onclick="showSection('Séries')"><b>▤</b><span>Séries</span></button>
+        <button class="tile" onclick="showSection('Animes')"><b>✦</b><span>Animes</span></button>
+        <button class="tile" onclick="showSection('Minha lista')"><b>♡</b><span>Minha lista</span></button>
+        <button class="tile" onclick="showSection('Mídia USB')"><b>▧</b><span>Mídia USB</span></button>
+      </div>
+    </section>
+    <section class="section countries">
+      <div class="section-head"><h2>Explore por país</h2></div>
+      <div class="country-row">
+        <button onclick="showSection('Brasil')">🇧🇷 <span>Brasil</span></button>
+        <button onclick="showSection('Portugal')">🇵🇹 <span>Portugal</span></button>
+        <button onclick="showSection('Estados Unidos')">🇺🇸 <span>EUA</span></button>
+        <button onclick="showSection('Japão')">🇯🇵 <span>Japão</span></button>
+        <button onclick="showSection('Coreia')">🇰🇷 <span>Coreia</span></button>
+      </div>
+    </section>
+    <section class="section status" id="content-panel">
+      <h2 id="panel-title">Bem-vindo ao JC Systems TV</h2>
+      <p id="panel-text">Escolha uma categoria para começar. Esta versão é uma demonstração da interface; ainda não reproduz canais ou filmes.</p>
+    </section>
+  </main>
+  <nav class="bottom">
+    <button class="active" onclick="showSection('Início')"><span>⌂</span>Início</button>
+    <button onclick="showSection('TV ao vivo')"><span>▣</span>Ao vivo</button>
+    <button onclick="showSection('Minha lista')"><span>♡</span>Minha lista</button>
+    <button onclick="showSection('Configurações')"><span>⚙</span>Ajustes</button>
+  </nav>
+  <script src="app.js"></script>
+</body>
+</html>

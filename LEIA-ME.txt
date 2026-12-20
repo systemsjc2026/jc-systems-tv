@@ -1,0 +1,12 @@
+JC SYSTEMS TV - PROTOTIPO MOBILE
+Esta é uma demonstração de interface, ainda sem reprodução de canais/filmes, login, painel administrativo ou servidor.
+
+ANDROID:
+Para instalar como PWA, publique os arquivos em um endereço HTTPS e abra no Chrome. Use o menu do navegador > Instalar app (ou Adicionar à tela inicial).
+
+IPHONE/IPAD:
+Publique os arquivos em HTTPS, abra o endereço no Safari, toque em Compartilhar > Adicionar à Tela de Início.
+
+IMPORTANTE:
+O pacote não é um APK nem um IPA. Para gerar aplicativo nativo Android (APK/AAB) e iOS (IPA), será necessário empacotar o projeto e assinar as versões. A publicação para iOS exige ferramentas e assinatura Apple apropriadas.
+Use apenas listas e transmissões que você tenha autorização para distribuir.
